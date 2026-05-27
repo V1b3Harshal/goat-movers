@@ -1,4 +1,6 @@
 import type { MetadataRoute } from "next";
+
+export const dynamic = "force-static";
 import { locationConfigs } from "./_locations/locationConfigs";
 
 const SITE_URL = "https://thegoatmovers.net";

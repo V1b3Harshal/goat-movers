@@ -1,5 +1,7 @@
 import { renderOGImage, OG_SIZE, OG_CONTENT_TYPE } from "@/lib/seo/ogImage";
 
+export const dynamic = "force-static";
+
 /* Default Open Graph / Twitter image for the whole site.
    Route-specific OG images live in per-route `opengraph-image.tsx` files. */
 

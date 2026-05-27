@@ -1,5 +1,7 @@
 import { renderOGImage, OG_SIZE, OG_CONTENT_TYPE } from "@/lib/seo/ogImage";
 
+export const dynamic = "force-static";
+
 export const alt = "Professional Packers & Labor-Only Movers";
 export const size = OG_SIZE;
 export const contentType = OG_CONTENT_TYPE;

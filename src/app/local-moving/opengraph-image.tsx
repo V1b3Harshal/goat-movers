@@ -1,5 +1,7 @@
 import { renderOGImage, OG_SIZE, OG_CONTENT_TYPE } from "@/lib/seo/ogImage";
 
+export const dynamic = "force-static";
+
 export const alt = "Local Movers in Vancouver, WA & Portland, OR — $125/hr";
 export const size = OG_SIZE;
 export const contentType = OG_CONTENT_TYPE;
