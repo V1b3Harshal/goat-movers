@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GOAT MOVERS 🚚
 
-## Getting Started
+A state-of-the-art, high-end landing page for a premium logistics and moving agency. Engineered with Next.js 16, React 19, and Tailwind CSS v4, this platform pairs gorgeous micro-interactions and interactive layouts with a highly optimized moving estimation intake funnel.
 
-First, run the development server:
+## 🚀 Key Features
+
+- **Interactive Moving Estimator**: A modular, multi-step dynamic cost calculator validating volume, distance, and custom white-glove moving parameters on the fly.
+- **Ultra-Modern UI/UX**: Designed with a high-impact color palette, modern typography hierarchy, and sleek container grids that load instantly.
+- **Fluid Layout & Scroll Inertia**: Smooth scrolling enabled via Lenis scroll, paired with Framer Motion entry reveals for premium visual performance.
+- **Next-Gen Tech Pipeline**: Engineered using the brand-new Next.js 16 App Router architecture and Tailwind CSS v4.
+- **Static Site Optimization**: Fully optimized and configured for static export distributions to Cloudflare Pages.
+
+## 🛠️ Technology Stack
+
+- **Framework**: Next.js 16 (App Router) + React 19 + TypeScript
+- **Animations**: Framer Motion 12 + GSAP + Lenis Scroll
+- **Three-Dimensional Elements**: Three.js integration ready
+- **Styling**: Tailwind CSS v4 + `@tailwindcss/postcss`
+- **Mail Pipeline**: Nodemailer for back-to-front quotation notification pipelines
+
+## 💻 Development & Build Setup
+
+### Prerequisites
+
+Ensure you have [Node.js](https://nodejs.org) (v18+ recommended) and npm/pnpm installed.
+
+### Installation
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Clone the repository
+git clone https://github.com/V1b3Harshal/goat-movers.git
+cd GOAT_moving
+
+# Install dependencies
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Local Development
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# Run local Next.js development server
+npm run dev
+```
+Open `http://localhost:3000` to inspect the project.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Static Build & Export
 
-## Learn More
+```bash
+# Compile and build Next.js static files
+npm run build
+```
+This triggers a static HTML export of the application, rendering files into the `/out` directory.
 
-To learn more about Next.js, take a look at the following resources:
+## ☁️ Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Configured for lightning-fast delivery via **Cloudflare Pages**:
+1. Connect your repository to Cloudflare Pages.
+2. Select **Next.js (Static HTML Export)** preset or set:
+   - **Build Command**: `npm run build`
+   - **Output Directory**: `out`
+3. Custom routing fallback mechanics are auto-handled by Wrangler integration config templates.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+Developed with passion by **Harshal** 🚀
