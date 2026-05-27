@@ -17,8 +17,9 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
-  /* Let next/image serve AVIF/WebP when the browser supports them. */
+  output: "export",
   images: {
+    unoptimized: true,
     formats: ["image/avif", "image/webp"],
   },
 
